@@ -1,0 +1,52 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #3c3c3c;
+    color: white;
+}
+
+h1 {
+    margin: 20px;
+    padding: 20px;
+    text-align: center;
+}
+
+.box1 {
+    margin: 20px;
+    padding: 10px;
+    background-color: coral;
+    color: black;   
+    border-radius: 8px;
+}
+
+.box2 {
+    margin: 20px;
+    padding: 10px;
+    background-color: darkred;
+    color: white;   
+    border-radius: 8px;
+}
+
+
+.navigation {
+    display: flex;
+    gap: 20px;
+    background-color: crimson;
+    margin: 0px;
+    padding: 10px;
+}
+
+a.nav-link {
+    color: white;
+    text-decoration: none;
+    text-transform: uppercase;
+}
+
+a.nav-link:hover {
+    text-decoration: underline;
+    color: lightsalmon;
+}
