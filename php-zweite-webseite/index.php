@@ -10,6 +10,9 @@
         elseif ($_GET['page'] == '3') {
             require_once 'vars_page3.php';
         }
+        elseif ($_GET['page'] == '4') {
+            require_once 'vars_page4.php';
+        }
         // bei allen anderen werten lade index
         else {
            require_once 'vars_index.php'; 
@@ -51,11 +54,11 @@
 
     require_once 'navigation.php';
 
-    echo '<div>';
+    echo '<div class="box1">';
     echo $text1;
     echo '</div>';
 
-    echo '<div>';
+    echo '<div class="box2">';
     echo $text2;
     echo '</div>';
 
