@@ -10,7 +10,13 @@
 
     htmlHead();    
 
-    echo 'test';
+    echo '<body>';
 
-    
+    echo WEBSITE_TITLE;
+
+    pageHeader();
+    pageMain();
+    pageFooter();
+
+    echo '</body>';
     echo '</html>';
