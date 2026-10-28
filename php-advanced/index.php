@@ -12,8 +12,6 @@
 
     echo '<body>';
 
-    echo WEBSITE_TITLE;
-
     pageHeader();
     pageMain();
     pageFooter();

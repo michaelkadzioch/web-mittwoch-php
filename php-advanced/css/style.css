@@ -1,3 +1,17 @@
+:root {
+    /* eigene Farbpalette */
+    --bright-snow: #f8f9fa;
+    --platinum: #e9ecef;
+    --alabaster-grey: #dee2e6;
+    --pale-slate: #ced4da;
+    --pale-slate-2: #adb5bd;
+    --slate-grey: #6c757d;
+    --iron-grey: #495057;
+    --gunmetal: #343a40;
+    --carbon-black: #212529;
+}
+
+
 * {
     box-sizing: border-box;
 }
@@ -5,8 +19,8 @@
 body {
     margin: 0;
     padding: 0;
-    background-color: #3c3c3c;
-    color: white;
+    background-color: var(--gunmetal);
+    color: var(--bright-snow);
 }
 
 h1 {
@@ -15,3 +29,46 @@ h1 {
     text-align: center;
 }
 
+
+header {
+    background-image: linear-gradient(to right, var(--platinum), var(--gunmetal));
+    padding: 50px;
+}
+
+footer {
+    background-color: var(--carbon-black);
+    padding: 50px;
+}
+
+main {
+    margin: 50px;
+    padding: 20px;
+    border-radius: 8px;
+    background-color: var(--iron-grey);
+}
+
+
+.headline {
+    display: flex;
+    flex-wrap: wrap;
+    padding: 20px;
+    gap: 10px;
+    justify-content: center;
+}
+
+.headline-item {
+    font-size: 3rem;
+    font-family: Arial, Helvetica, sans-serif;
+    text-transform: uppercase;
+    padding: 5px;
+}
+
+.headline-item:nth-child(odd) {
+    background-color: crimson;
+    transform: rotate(8deg);
+}
+
+.headline-item:nth-child(even) {
+    background-color: lightgreen;
+    transform: rotate(-8deg);
+}

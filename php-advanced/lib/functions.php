@@ -15,21 +15,48 @@ function htmlHead() {
 
 // Seiten Kopfzeile
 function pageHeader() {
-    echo '<div>Kopf</div>';
+    $headline = WEBSITE_TITLE;
+
+    $htmlFormatHeadline = generateHeadline($headline);
+
+    echo '<header>';
+
+    // echo '<div class="headline"> <div class="headline-item">H</div> <div class="headline-item">a</div> <div class="headline-item">a</div> </div>';
+
+    echo $htmlFormatHeadline;
+
+    echo '</header>';
 
     return;
 }
 
 // Seiten Fußzeile
 function pageFooter() {
-    echo '<div>Fuß</div>';
+    echo '<footer>Fuß</footer>';
 
     return;
 }
 
 // Seiten Hauptteile
 function pageMain() {
-    echo '<div>Hauptteil</div>';
+    echo '<main>Hauptteil</main>';
 
     return;
+}
+
+
+function generateHeadline($text) {
+    $letterArray = str_split($text);
+
+    $htmlString = '<div class="headline">';
+
+    foreach ($letterArray as $letter) {
+        $htmlString .= '<div class="headline-item">';
+        $htmlString .= $letter;
+        $htmlString .= '</div>';
+    }
+
+    $htmlString .= '</div>';
+
+    return $htmlString;
 }
