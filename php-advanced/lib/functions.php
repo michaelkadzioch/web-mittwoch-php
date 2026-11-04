@@ -20,11 +20,7 @@ function pageHeader() {
     $htmlFormatHeadline = generateHeadline($headline);
 
     echo '<header>';
-
-    // echo '<div class="headline"> <div class="headline-item">H</div> <div class="headline-item">a</div> <div class="headline-item">a</div> </div>';
-
     echo $htmlFormatHeadline;
-
     echo '</header>';
 
     return;
@@ -51,6 +47,10 @@ function generateHeadline($text) {
     $htmlString = '<div class="headline">';
 
     foreach ($letterArray as $letter) {
+        if ($letter == ' '){
+            $letter = '-';
+        }
+
         $htmlString .= '<div class="headline-item">';
         $htmlString .= $letter;
         $htmlString .= '</div>';
@@ -60,3 +60,4 @@ function generateHeadline($text) {
 
     return $htmlString;
 }
+
