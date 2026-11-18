@@ -38,6 +38,9 @@ header {
 footer {
     background-color: var(--carbon-black);
     padding: 50px;
+    text-align: center;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 0.8rem;
 }
 
 main {
@@ -71,4 +74,22 @@ main {
 .headline-item:nth-child(even) {
     background-color: lightgreen;
     transform: rotate(-8deg);
+}
+
+
+.main-content-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 10px;
+}
+
+.main-content-item {
+    background-color: var(--slate-grey);
+    padding: 15px;
+    border: 1px solid var(--pale-slate);
+    border-radius: 8px;
+}
+
+.main-content-item:hover {
+    border: 1px solid var(--slate-grey);
 }

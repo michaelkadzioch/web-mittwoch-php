@@ -28,14 +28,29 @@ function pageHeader() {
 
 // Seiten Fußzeile
 function pageFooter() {
-    echo '<footer>Fuß</footer>';
+    echo '<footer>';
+    echo '<div>'.WEBSITE_TITLE.'</div>';
+    echo '<div>copyright by '.AUTHOR.'</div>';
+    echo '</footer>';
 
     return;
 }
 
 // Seiten Hauptteile
 function pageMain() {
-    echo '<main>Hauptteil</main>';
+    echo '<main>';
+
+    echo '<div class="main-content-grid">';
+
+    for($i = 0; $i < MAIN_ITEM_COUNT; $i++) {
+        echo '<div class="main-content-item">';
+        echo loremIpsum();
+        echo '</div>';
+    }
+    
+    echo '</div>';
+
+    echo '</main>'; 
 
     return;
 }
@@ -61,3 +76,24 @@ function generateHeadline($text) {
     return $htmlString;
 }
 
+
+function loremIpsum() {
+    $text = '<div>Lorem ipsum dolor sit amet, consetetur sadipscing elitr, 
+        sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, 
+        sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet 
+        clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet. 
+        Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod 
+        tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At 
+        vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, 
+        no sea takimata sanctus est Lorem ipsum dolor sit amet. Lorem ipsum dolor sit amet, 
+        consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et 
+        dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo 
+        dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem 
+        ipsum dolor sit amet.  
+        Duis autem vel eum iriure dolor in hendrerit in vulputate velit esse molestie 
+        consequat, vel illum dolore eu feugiat nulla facilisis at vero eros et accumsan 
+        et iusto odio dignissim qui blandit praesent luptatum zzril delenit augue duis 
+        dolore te feugait nulla facilisi. Lorem ipsum dolor sit amet, consectetuer</div>';
+
+    return $text;
+}
