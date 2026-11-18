@@ -37,14 +37,26 @@ function pageFooter() {
 }
 
 // Seiten Hauptteile
-function pageMain() {
+function pageMain($content) {
     echo '<main>';
 
     echo '<div class="main-content-grid">';
 
-    for($i = 0; $i < MAIN_ITEM_COUNT; $i++) {
+    // for($i = 0; $i < MAIN_ITEM_COUNT; $i++) {
+    //     echo '<div class="main-content-item">';
+    //     echo loremIpsum();
+    //     echo '</div>';
+    // }
+
+    for($i = 1; $i <= count($content); $i++) {
         echo '<div class="main-content-item">';
-        echo loremIpsum();
+        echo '<h1>'.$content[$i]['headline'].'</h1>';
+        echo '<div>'.$content[$i]['text'].'</div>';
+
+        if(isset($content[$i]['link'])) {
+            echo '<div>'.$content[$i]['link'].'</div>';
+        }
+
         echo '</div>';
     }
     
@@ -78,7 +90,8 @@ function generateHeadline($text) {
 
 
 function loremIpsum() {
-    $text = '<div>Lorem ipsum dolor sit amet, consetetur sadipscing elitr, 
+    $text = '<div>
+        Lorem ipsum dolor sit amet, consetetur sadipscing elitr, 
         sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, 
         sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet 
         clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet. 
@@ -93,7 +106,8 @@ function loremIpsum() {
         Duis autem vel eum iriure dolor in hendrerit in vulputate velit esse molestie 
         consequat, vel illum dolore eu feugiat nulla facilisis at vero eros et accumsan 
         et iusto odio dignissim qui blandit praesent luptatum zzril delenit augue duis 
-        dolore te feugait nulla facilisi. Lorem ipsum dolor sit amet, consectetuer</div>';
+        dolore te feugait nulla facilisi. Lorem ipsum dolor sit amet, consectetuer
+        </div>';
 
     return $text;
 }

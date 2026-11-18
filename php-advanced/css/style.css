@@ -24,9 +24,11 @@ body {
 }
 
 h1 {
-    margin: 20px;
-    padding: 20px;
+    margin: 10px;
+    padding: 2px;
     text-align: center;
+    color: lightgreen;
+    font-size: 1.6rem;
 }
 
 
@@ -86,10 +88,10 @@ main {
 .main-content-item {
     background-color: var(--slate-grey);
     padding: 15px;
-    border: 1px solid var(--pale-slate);
+    border: 1px solid var(--slate-grey);
     border-radius: 8px;
 }
 
 .main-content-item:hover {
-    border: 1px solid var(--slate-grey);
+    border: 1px solid var(--pale-grey);
 }

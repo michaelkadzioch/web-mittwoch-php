@@ -9,4 +9,4 @@ define('AUTHOR', 'Michael');
 
 define('CSS_THEME', 'css/style.css');
 
-define('MAIN_ITEM_COUNT', 60);
+define('MAIN_ITEM_COUNT', 9);
