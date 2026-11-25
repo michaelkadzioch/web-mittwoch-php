@@ -92,6 +92,25 @@ main {
     border-radius: 8px;
 }
 
-.main-content-item:hover {
+/* .main-content-item:hover {
     border: 1px solid var(--pale-grey);
+} */
+
+
+.main-nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    background-color: var(--slate-grey);
+    padding: 12px;
+    gap: 8px;
+}
+
+.main-nav-item {
+    padding: 8px;
+    text-align: center;
+    background-color: var(--gunmetal);
+    border-radius: 8px;
+    text-transform: uppercase;
+    font-size: 1.1rem;
 }

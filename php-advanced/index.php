@@ -4,6 +4,7 @@
     require_once(__DIR__.'/lib/config.php');
     require_once(__DIR__.'/lib/functions.php');
     require_once(__DIR__.'/content/main-content.php');
+    require_once(__DIR__.'/content/main-nav.php');
 
 
     echo '<!DOCTYPE html>
@@ -13,10 +14,24 @@
 
     echo '<body>';
 
-    // var_dump($mainContent[2]['headline']);
-
     pageHeader();
-    pageMain($mainContent);
+    pageMainNav($mainNav);
+
+    if(isset($_GET['page'])) {
+        // echo $_GET['page'];
+        if(array_key_exists($_GET['page'], $subContent)) {
+            pageContent();
+        }
+        else {
+            echo '<main>';
+            echo '<h1>Seite nicht gefunden!</h1>';
+            echo '</main>';
+        }
+    }
+    else {
+        pageMain($mainContent);
+    }
+
     pageFooter();
 
     echo '</body>';

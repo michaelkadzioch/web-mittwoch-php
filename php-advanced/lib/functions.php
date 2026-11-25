@@ -36,17 +36,25 @@ function pageFooter() {
     return;
 }
 
+// Seiten Hauptmenü
+function pageMainNav($content) {
+    echo '<div class="main-nav">';
+
+    for($i = 1; $i <= count($content); $i++){
+        echo '<div class="main-nav-item">'.$content[$i]['text'].'</div>';
+    }
+
+    echo '</div>';
+
+    return;
+}
+
+
 // Seiten Hauptteile
 function pageMain($content) {
     echo '<main>';
 
     echo '<div class="main-content-grid">';
-
-    // for($i = 0; $i < MAIN_ITEM_COUNT; $i++) {
-    //     echo '<div class="main-content-item">';
-    //     echo loremIpsum();
-    //     echo '</div>';
-    // }
 
     for($i = 1; $i <= count($content); $i++) {
         echo '<div class="main-content-item">';
@@ -63,6 +71,16 @@ function pageMain($content) {
     echo '</div>';
 
     echo '</main>'; 
+
+    return;
+}
+
+
+function pageContent() {
+    echo '<main>';
+    echo '<h1>Hallo welt aus der funktion</h1>';
+    echo loremIpsum();
+    echo '</main>';
 
     return;
 }
