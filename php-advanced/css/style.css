@@ -31,6 +31,11 @@ h1 {
     font-size: 1.6rem;
 }
 
+a {
+    color: var(--bright-snow);
+    text-decoration: none;
+}
+
 
 header {
     background-image: linear-gradient(to right, var(--platinum), var(--gunmetal));

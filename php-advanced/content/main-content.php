@@ -6,7 +6,7 @@ $mainContent = array(
     1 => array(
         'headline'  => 'hallo Welt',
         'text'      => 'das ist ein text',
-        'link'      => 'hier klicken'
+        'link'      => 'seite1'
         ),
 
     2 => array(
@@ -16,12 +16,12 @@ $mainContent = array(
 
     3 => array(
         'headline'  => 'hallo 123',
-        'link'      => 'noch ein link',
         'text'      => 'noch ein text'
         ),
 
     4 => array(
-        'headline'  => 'box 4',
-        'text'      => 'noch ein text schon wieder'
+        'headline'  => 'Kontakt',
+        'text'      => 'noch ein text schon wieder',
+        'link'      => 'kontakt'
         )
     );

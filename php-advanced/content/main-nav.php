@@ -5,12 +5,12 @@
 $mainNav = array(
     1 => array(
         'text'      => 'button 1',
-        'link'      => 'hier klicken'
+        'link'      => 'seite1'
     ),
 
     2 => array(
-        'text'      => 'seite 2',
-        'link'      => 'hier klicken'
+        'text'      => 'Unser Shop',
+        'link'      => 'shop'
     ),
 
     3 => array(

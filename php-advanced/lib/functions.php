@@ -40,8 +40,14 @@ function pageFooter() {
 function pageMainNav($content) {
     echo '<div class="main-nav">';
 
+    echo '<a href="index.php">';
+    echo '<div class="main-nav-item">Startseite</div>';
+    echo '</a>';
+
     for($i = 1; $i <= count($content); $i++){
+        echo '<a href="index.php?page='.$content[$i]['link'].'">';
         echo '<div class="main-nav-item">'.$content[$i]['text'].'</div>';
+        echo '</a>';
     }
 
     echo '</div>';
@@ -62,7 +68,9 @@ function pageMain($content) {
         echo '<div>'.$content[$i]['text'].'</div>';
 
         if(isset($content[$i]['link'])) {
-            echo '<div>'.$content[$i]['link'].'</div>';
+            echo '<a href="index.php?page='.$content[$i]['link'].'">';
+            echo '<div>📰 weiter lesen ...</div>';
+            echo '</a>';
         }
 
         echo '</div>';
@@ -76,9 +84,10 @@ function pageMain($content) {
 }
 
 
-function pageContent() {
+function pageContent($content) {
     echo '<main>';
-    echo '<h1>Hallo welt aus der funktion</h1>';
+    echo '<h1>'.$content['headline'].'</h1>';
+    echo '<div>'.$content['text'].'</div>';
     echo loremIpsum();
     echo '</main>';
 
